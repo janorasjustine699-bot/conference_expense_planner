@@ -1,0 +1,204 @@
+/* 🌸 Base Page Setup */
+body {
+  font-family: "Poppins", sans-serif;
+  background: url("images/background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  margin: 0;
+  position: relative;
+}
+
+/* Soft pink overlay to keep content readable */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 240, 245, 0.9); /* soft translucent layer */
+  z-index: -1;
+}
+
+/* 🌙 Navbar Styling */
+.navbar {
+  background: linear-gradient(90deg, #0a2740, #1f3c88);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 45px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Brand / Title */
+.navbar h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  color: #ffd700;
+  letter-spacing: 0.5px;
+}
+
+/* Navbar Links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+  margin-left: auto;
+  margin-right: 25px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #ffd700;
+}
+
+/* ✨ "Show Details" Button */
+.details-btn {
+  background: linear-gradient(90deg, #ffd700, #ffea4d);
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #000;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.details-btn:hover {
+  background: linear-gradient(90deg, #ffe44d, #fff066);
+  transform: scale(1.05);
+}
+
+/* 🏷 Section Titles */
+.section {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.section-title {
+  background-color: #1f3c88;
+  color: white;
+  padding: 10px 40px;
+  font-size: 22px;
+  font-weight: 600;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 0 auto 15px auto;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 📦 Cards */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-weight: bold;
+  color: #1f3c88;
+}
+
+/* ➕ Quantity Controls */
+.quantity-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.quantity-controls button {
+  background: #1f3c88;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.quantity-controls button:hover {
+  background: #2e4aa4;
+}
+
+/* 💰 Totals */
+.total {
+  background: #fff;
+  width: fit-content;
+  margin: 15px auto;
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  color: #1f3c88;
+}
+
+/* 🍽 Meals Section */
+.meals-section {
+  margin: 20px;
+}
+
+.meals-section input[type="number"] {
+  margin-left: 10px;
+  padding: 5px;
+  width: 70px;
+}
+
+.meals-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.meal-item {
+  text-align: center;
+}

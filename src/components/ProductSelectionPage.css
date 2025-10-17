@@ -1,0 +1,28 @@
+.product-selection-page {
+  padding: 30px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.counter button {
+  margin: 0 5px;
+}
+
+.show-summary {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
